@@ -21,17 +21,17 @@
 <!-- ░░░░░░░░░░░░░░░░░░░  CONTACT BADGES  ░░░░░░░░░░░░░░░░░░░ -->
 
 <p align="center">
-  <a href="https://github.com/defnotwig"><img src="https://img.shields.io/badge/GitHub-defnotwig-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/defnotwig"><img src="https://img.shields.io/badge/GitHub-defnotwig-806000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/glrrivera"><img src="https://img.shields.io/badge/LinkedIn-glrrivera-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/glrrivera"><img src="https://img.shields.io/badge/LinkedIn-glrrivera-806000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:ludwigrivera13@gmail.com"><img src="https://img.shields.io/badge/Email-ludwigrivera13-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:ludwigrivera13@gmail.com"><img src="https://img.shields.io/badge/Email-ludwigrivera13-806000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   &nbsp;
-  <img src="https://img.shields.io/badge/Calamba,_Laguna,_PH-161b22?style=for-the-badge&logo=googlemaps&logoColor=58A6FF" alt="Location" />
+  <img src="https://img.shields.io/badge/Calamba,_Laguna,_PH-806000?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=defnotwig&style=for-the-badge&color=161b22&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=defnotwig&style=for-the-badge&color=806000&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 ---
@@ -64,12 +64,12 @@ I build production-grade AI systems — from agentic operations assistants with 
   <summary><b>👨‍💻 Programming and Markup Languages</b></summary>
   <br />
   <p>
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-    <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostGreSQL" />
+    <img src="https://img.shields.io/badge/Python-806000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/JavaScript-806000?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/TypeScript-806000?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/HTML5-806000?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+    <img src="https://img.shields.io/badge/CSS3-806000?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+    <img src="https://img.shields.io/badge/SQL-806000?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostGreSQL" />
   </p>
 </details>
 
@@ -77,14 +77,14 @@ I build production-grade AI systems — from agentic operations assistants with 
   <summary><b>🧩 Frameworks and Libraries</b></summary>
   <br />
   <p>
-    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-    <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-    <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-    <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-    <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-    <img src="https://img.shields.io/badge/TipTap-1a1a2e?style=for-the-badge&logo=tiptap&logoColor=white" alt="TipTap" />
+    <img src="https://img.shields.io/badge/React-806000?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+    <img src="https://img.shields.io/badge/Next.js-806000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+    <img src="https://img.shields.io/badge/FastAPI-806000?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+    <img src="https://img.shields.io/badge/Node.js-806000?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+    <img src="https://img.shields.io/badge/Express-806000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+    <img src="https://img.shields.io/badge/Vite-806000?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-806000?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+    <img src="https://img.shields.io/badge/TipTap-806000?style=for-the-badge&logo=tiptap&logoColor=white" alt="TipTap" />
   </p>
 </details>
 
@@ -92,13 +92,13 @@ I build production-grade AI systems — from agentic operations assistants with 
   <summary><b>🤖 AI / ML</b></summary>
   <br />
   <p>
-    <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-    <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-    <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-    <img src="https://img.shields.io/badge/Ollama-FFFFFF?style=for-the-badge&logo=ollama&logoColor=black" alt="Ollama" />
-    <img src="https://img.shields.io/badge/OpenRouter-8B5CF6?style=for-the-badge" alt="OpenRouter" />
-    <img src="https://img.shields.io/badge/AWS_Bedrock-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Bedrock" />
-    <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+    <img src="https://img.shields.io/badge/OpenAI-806000?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+    <img src="https://img.shields.io/badge/Claude-806000?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+    <img src="https://img.shields.io/badge/Gemini-806000?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+    <img src="https://img.shields.io/badge/Ollama-806000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+    <img src="https://img.shields.io/badge/OpenRouter-806000?style=for-the-badge" alt="OpenRouter" />
+    <img src="https://img.shields.io/badge/AWS_Bedrock-806000?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Bedrock" />
+    <img src="https://img.shields.io/badge/LangChain-806000?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
   </p>
 </details>
 
@@ -106,10 +106,10 @@ I build production-grade AI systems — from agentic operations assistants with 
   <summary><b>🗄️ Databases and Cloud</b></summary>
   <br />
   <p>
-    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-    <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-    <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" alt="AWS EC2" />
-    <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+    <img src="https://img.shields.io/badge/PostgreSQL-806000?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+    <img src="https://img.shields.io/badge/SQLite-806000?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+    <img src="https://img.shields.io/badge/AWS_EC2-806000?style=for-the-badge&logo=amazonec2&logoColor=white" alt="AWS EC2" />
+    <img src="https://img.shields.io/badge/Vercel-806000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
   </p>
 </details>
 
@@ -117,12 +117,12 @@ I build production-grade AI systems — from agentic operations assistants with 
   <summary><b>🔧 DevOps and Tools</b></summary>
   <br />
   <p>
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-    <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-    <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-    <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" alt="SonarQube" />
-    <img src="https://img.shields.io/badge/Lark-3370FF?style=for-the-badge&logo=lark&logoColor=white" alt="Lark" />
+    <img src="https://img.shields.io/badge/Docker-806000?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+    <img src="https://img.shields.io/badge/GitHub_Actions-806000?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+    <img src="https://img.shields.io/badge/Git-806000?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+    <img src="https://img.shields.io/badge/VS_Code-806000?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+    <img src="https://img.shields.io/badge/SonarQube-806000?style=for-the-badge&logo=sonarqube&logoColor=white" alt="SonarQube" />
+    <img src="https://img.shields.io/badge/Lark-806000?style=for-the-badge&logo=lark&logoColor=white" alt="Lark" />
   </p>
 </details>
 
@@ -158,8 +158,8 @@ I build production-grade AI systems — from agentic operations assistants with 
 AI-powered PC builder validating 3,200+ hardware compatibility rules in real-time with ML-driven recommendations.
 
 <p>
-  <img src="https://img.shields.io/github/stars/defnotwig/KWise-Final?style=flat-square&color=58A6FF" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/defnotwig/KWise-Final?style=flat-square&color=8B949E" alt="Forks" />
+  <img src="https://img.shields.io/github/stars/defnotwig/KWise-Final?style=flat-square&color=806000" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/defnotwig/KWise-Final?style=flat-square&color=806000" alt="Forks" />
 </p>
 
 `React` `Node.js` `PostgreSQL` `Ollama`
@@ -171,8 +171,8 @@ AI-powered PC builder validating 3,200+ hardware compatibility rules in real-tim
 Clinical decision support system with AI-powered treatment plan generation, drug interaction detection, and risk scoring.
 
 <p>
-  <img src="https://img.shields.io/github/stars/defnotwig/AI-Powered-Treatment-Plan-Assistant?style=flat-square&color=58A6FF" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/defnotwig/AI-Powered-Treatment-Plan-Assistant?style=flat-square&color=8B949E" alt="Forks" />
+  <img src="https://img.shields.io/github/stars/defnotwig/AI-Powered-Treatment-Plan-Assistant?style=flat-square&color=806000" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/defnotwig/AI-Powered-Treatment-Plan-Assistant?style=flat-square&color=806000" alt="Forks" />
 </p>
 
 `TypeScript` `React` `Zod` `Node.js`
@@ -186,8 +186,8 @@ Clinical decision support system with AI-powered treatment plan generation, drug
 Safety-first PostgreSQL migration engine for Node.js with advisory locks, drift detection, checksum verification, and lint rules.
 
 <p>
-  <img src="https://img.shields.io/github/stars/defnotwig/pg-safe-migrate?style=flat-square&color=58A6FF" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/defnotwig/pg-safe-migrate?style=flat-square&color=8B949E" alt="Forks" />
+  <img src="https://img.shields.io/github/stars/defnotwig/pg-safe-migrate?style=flat-square&color=806000" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/defnotwig/pg-safe-migrate?style=flat-square&color=806000" alt="Forks" />
 </p>
 
 `TypeScript` `React` `PostgreSQL` `Node.js`
@@ -199,8 +199,8 @@ Safety-first PostgreSQL migration engine for Node.js with advisory locks, drift 
 Embeddable stablecoin-to-fiat FX widget with fallback rate providers and AI-powered quote explanations.
 
 <p>
-  <img src="https://img.shields.io/github/stars/defnotwig/Real-time_FX_Fee_Transparency_Widget?style=flat-square&color=58A6FF" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/defnotwig/Real-time_FX_Fee_Transparency_Widget?style=flat-square&color=8B949E" alt="Forks" />
+  <img src="https://img.shields.io/github/stars/defnotwig/Real-time_FX_Fee_Transparency_Widget?style=flat-square&color=806000" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/defnotwig/Real-time_FX_Fee_Transparency_Widget?style=flat-square&color=806000" alt="Forks" />
 </p>
 
 `TypeScript` `React` `Zod` `Node.js`
@@ -214,8 +214,8 @@ Embeddable stablecoin-to-fiat FX widget with fallback rate providers and AI-powe
 Profile switcher tool for managing multiple Copilot/Codex configurations across different environments and workspaces.
 
 <p>
-  <img src="https://img.shields.io/github/stars/defnotwig/codex-profile-switcher?style=flat-square&color=58A6FF" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/defnotwig/codex-profile-switcher?style=flat-square&color=8B949E" alt="Forks" />
+  <img src="https://img.shields.io/github/stars/defnotwig/codex-profile-switcher?style=flat-square&color=806000" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/defnotwig/codex-profile-switcher?style=flat-square&color=806000" alt="Forks" />
 </p>
 
 `Python` `Copilot` `CLI`
@@ -227,8 +227,8 @@ Profile switcher tool for managing multiple Copilot/Codex configurations across 
 Static analysis platform detecting unsafe AI-generated code before production via deterministic + AI-assisted review.
 
 <p>
-  <img src="https://img.shields.io/github/stars/defnotwig/slopshield-ai?style=flat-square&color=58A6FF" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/defnotwig/slopshield-ai?style=flat-square&color=8B949E" alt="Forks" />
+  <img src="https://img.shields.io/github/stars/defnotwig/slopshield-ai?style=flat-square&color=806000" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/defnotwig/slopshield-ai?style=flat-square&color=806000" alt="Forks" />
 </p>
 
 `Python` `LLM APIs` `Lark`
@@ -243,7 +243,7 @@ Static analysis platform detecting unsafe AI-generated code before production vi
 
 <p align="center">
   <a href="https://github.com/sponsors/defnotwig">
-    <img src="https://img.shields.io/badge/💖_Support_My_Work-GitHub_Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor" />
+    <img src="https://img.shields.io/badge/💖_Support_My_Work-GitHub_Sponsors-806000?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor" />
   </a>
 </p>
 
