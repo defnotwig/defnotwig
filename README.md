@@ -50,7 +50,7 @@ I build production-grade AI systems — from agentic operations assistants with 
 
 <p align="center">
   <a href="https://github.com/defnotwig">
-    <img src="https://streak-stats.demolab.com?user=defnotwig&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=484F58&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub Streak" />
+    <img src="https://streak-stats.demolab.com?user=defnotwig&timezone=Asia/Manila&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=484F58&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub Streak" />
   </a>
 </p>
 
@@ -134,11 +134,11 @@ I build production-grade AI systems — from agentic operations assistants with 
 
 <p align="center">
   <a href="https://github.com/defnotwig">
-    <img height="180" src="https://github-stats-extended.vercel.app/api?username=defnotwig&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&text_color=C9D1D9&ring_color=58A6FF&cache_seconds=86400&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=defnotwig&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&text_color=C9D1D9&ring_color=58A6FF&cache_seconds=1800&count_private=true&include_all_commits=true" alt="GitHub Stats" />
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/defnotwig">
-    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=defnotwig&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&cache_seconds=86400" alt="Top Languages" />
+    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=defnotwig&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&cache_seconds=1800" alt="Top Languages" />
   </a>
 </p>
 
